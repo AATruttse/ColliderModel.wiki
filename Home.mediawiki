@@ -1,0 +1,3 @@
+Welcome to the ColliderModel wiki!
+
+This project intended to model heavy-ion collider and simulate processes running in it
